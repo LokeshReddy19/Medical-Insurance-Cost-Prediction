@@ -36,7 +36,7 @@ df = load_data()
 # ==============================
 # APP TITLE
 # ==============================
-st.title("💰 Insurance Cost Prediction Project")
+st.title("💰 Medical Insurance Cost Prediction")
 st.write("Complete ML project with EDA, model training, evaluation & prediction")
 
 
